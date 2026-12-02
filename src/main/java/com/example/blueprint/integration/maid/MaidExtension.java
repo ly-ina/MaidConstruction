@@ -39,6 +39,9 @@ public class MaidExtension implements ILittleMaid {
             MinecraftForge.EVENT_BUS.register(MaidCraftTickHandler.class);
             // "谁有哪些女仆"那张表：进游戏时扫一遍，供指挥台界面列"我的女仆"用
             MinecraftForge.EVENT_BUS.register(MaidOwnershipTracker.class);
+            // 跨维度随行：玩家换维度时把跟随中的女仆带过去。
+            // 不能指望女仆自己的跨维度 AI——玩家一走她所在区块就卸载，她不 tick 就跑不到那段逻辑
+            MinecraftForge.EVENT_BUS.register(MaidTraveler.class);
         }
     }
 
