@@ -6,6 +6,10 @@
   "block.maidconstruction.creative_maid_interface": "创造女仆接口",
   "item.maidconstruction.wireless_maid_terminal": "无线女仆终端",
   "item.maidconstruction.maid_binding_card": "女仆绑定卡",
+  "item.maidconstruction.dimension_anchor": "维度之锚",
+  "item.maidconstruction.dimension_anchor.desc": "右键：进入建筑维度",
+  "item.maidconstruction.dimension_anchor.desc_back": "在建筑维度内右键：回到进来时的位置",
+  "item.maidconstruction.dimension_anchor.missing": "建筑维度没能加载：检查模组的数据包",
 
   "itemGroup.maidconstruction.main": "女仆建筑",
 
@@ -44,6 +48,7 @@
   "manual.maidconstruction.page5": "【五 · 进度、速度与卡住】\n\n目标：看懂那条进度，并判断她卡在哪一步。\n\n· 条上：建筑名 + 还剩多少块；条下：去取料 / 前往站位 / 正在建造\n· 速度：基准 5 块/秒，好感度每 5 点 +1，上限 400 块/秒\n· 「去取料」＝缺料或终端离线；「前往站位」＝往外走；「正在建造」但不动＝那一块够不到\n\n※ 附近有别的女仆在建时，条会自动切到最近的那位；同一处工地取最全的进度。看不出来就翻 logs/latest.log 搜 [蓝图施工]——她每 30 秒写一行（状态、进度、站位、取料目标）。",
   "manual.maidconstruction.page6": "【六 · 蓝图终端与图纸库】\n\n目标：从一件物品里看到整个工地。\n\n合成：上排正中玻璃板；中排红石—蓝图—红石；下排正中黑曜石。\n\n· 右键空气：主页（指挥台在哪、托着哪张图、每只女仆在干嘛）\n· 页脚「图纸库」：3D 缩略图 → 看材料 / 取到手上 / 托管给指挥台\n\n※ 图纸目录每五秒自动重扫，往文件夹里丢新图不用重启。",
   "manual.maidconstruction.page7": "【七 · 指挥台与录制】\n\n目标：把投影钉在世界上，并把一座建筑录成图纸。\n\n合成：上排正中铁砧；中排红石—蓝图—红石；下排正中黑曜石。\n\n· 绑：拿蓝图终端右键它（潜行＝解绑）；空手右键＝打开界面\n· 投影：图纸库 → 点开一份 →「投影」→ 右键选位置 / ←→ 转 / ↑↓ 翻面 / E 定下 / Q 取消\n· 指派好女仆，再按「开始建造」；取消投影＝撤单，拆掉指挥台也一样\n· 录制：图纸库下方填名字 →「录制」→ 右键两个角点，←→↑↓ 微调（Ctrl 调起点、Shift 反向），E 完成、Q 取消\n\n※ 录制时不能飞、不能穿墙；录完直接写进 maidconstruction/blueprints 目录。",
+  "manual.maidconstruction.page8": "【八 · 建筑维度】\n\n目标：找个干净地方，把蓝图对齐上去。\n\n获取：黑白混凝土围一圈、正中一颗末影珍珠（棋盘图案）。\n\n· 右键进入；在里面再右键，回到进来前站的位置\n· 下次再进，落点是上一次离开的地方，不是原点\n· 地面一格一个区块：一圈黑边、中间白心，黑线就是区块边界\n· 不刷怪、不长草、不生成村庄\n\n※ 锚点脚下被挖空时会退回默认落点，不会摔进虚空。\n※ 想在里面摆村民做场景，用生成蛋——自然生成被整个关掉了。",
   "gui.maidconstruction.build_progress_unnamed": "未命名建筑：还剩 %s 块 · %s%%",
   "gui.maidconstruction.build_progress_named": "%s：还剩 %s 块 · %s%%",
   "gui.maidconstruction.study.title": "学习池",

@@ -1,0 +1,10 @@
+{
+  "type": "maidconstruction:build_room",
+  "generator": {
+    "type": "maidconstruction:checkerboard",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "minecraft:the_void"
+    }
+  }
+}

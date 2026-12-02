@@ -37,6 +37,8 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.BINDING_BOOK.get());
                         // 指挥台与 AE2 无关，谁都能用；AE2 那几个终端在下面单独加
                         output.accept(ModItems.COMMAND_POST.get());
+                        // 建筑维度的入口：进去测蓝图、对齐区块都在这儿
+                        output.accept(ModItems.DIMENSION_ANCHOR.get());
                         // 终端物品只在 AE2 存在时才有注册对象：访问这个字段会初始化
                         // Ae2TerminalRegistry 的静态字段，未装 AE2 时那是个 NoClassDefFoundError
                         if (Ae2Compat.isLoaded()) {

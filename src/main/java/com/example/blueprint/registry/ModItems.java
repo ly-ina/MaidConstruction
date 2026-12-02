@@ -3,6 +3,7 @@ package com.example.blueprint.registry;
 import com.example.blueprint.BlueprintMod;
 import com.example.blueprint.item.BindingBookItem;
 import com.example.blueprint.item.BlueprintTerminalItem;
+import com.example.blueprint.item.DimensionAnchorItem;
 import com.example.blueprint.item.ManualItem;
 import net.minecraft.world.item.BlockItem;
 import com.example.blueprint.item.BlueprintItem;
@@ -52,4 +53,13 @@ public class ModItems {
      */
     public static final RegistryObject<Item> MANUAL = ITEMS.register("manual",
             () -> new ManualItem(new Item.Properties().stacksTo(1)));
+
+    /**
+     * 维度之锚：右键进建筑维度，在里面再右键回原地。
+     * <p>
+     * 不堆叠——它是"一把钥匙"，一个就够；多把也不会各自记住不同的返回点，
+     * 返回坐标存在玩家身上而不是物品 NBT 里。
+     */
+    public static final RegistryObject<Item> DIMENSION_ANCHOR = ITEMS.register("dimension_anchor",
+            () -> new DimensionAnchorItem(new Item.Properties().stacksTo(1)));
 }
